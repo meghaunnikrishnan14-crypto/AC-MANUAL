@@ -1,0 +1,7 @@
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-ollama
+langchain-community
+faiss-cpu
+flask
